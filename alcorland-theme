@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "$HOME/.local/share/alcorland/dotfiles/scripts/theme-manager.sh" "$@"
