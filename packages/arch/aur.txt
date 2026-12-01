@@ -1,0 +1,2 @@
+# Required AUR packages
+vibepanel-bin

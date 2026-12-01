@@ -1,0 +1,20 @@
+# Core desktop and runtime requirements
+base-devel
+git
+hyprland
+hyprpaper
+waybar
+kitty
+fastfetch
+wofi
+playerctl
+pavucontrol
+networkmanager
+wireplumber
+brightnessctl
+dolphin
+hyprlock
+curl
+imagemagick
+noto-fonts
+ttf-nerd-fonts-symbols
