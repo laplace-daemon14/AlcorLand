@@ -1,0 +1,42 @@
+* {
+    font-family: "Noto Sans", "Symbols Nerd Font", sans-serif;
+    font-size: 14px;
+}
+
+window {
+    background-color: rgba(@BACKGROUND_RGB@, 0.96);
+    border: 1px solid @ACCENT@;
+    border-radius: 14px;
+}
+
+#outer-box { padding: 14px; }
+
+#input {
+    background-color: rgba(@ACCENT_DARK_RGB@, 0.25);
+    color: @FOREGROUND@;
+    border: 1px solid @ACCENT@;
+    border-radius: 9px;
+    padding: 11px 13px;
+    margin: 0 0 12px 0;
+}
+
+#entry {
+    background-color: transparent;
+    color: @FOREGROUND@;
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin: 2px 0;
+}
+
+#entry:selected {
+    background-color: @ACCENT_DARK@;
+    border: 1px solid @ACCENT_BRIGHT@;
+}
+
+#text {
+    color: @FOREGROUND@;
+    margin-left: 8px;
+}
+
+#entry:selected #text { color: #ffffff; }
+#img { margin-right: 8px; }

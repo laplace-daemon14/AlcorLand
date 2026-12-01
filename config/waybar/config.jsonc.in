@@ -1,0 +1,125 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 8,
+  "margin-top": 4,
+  "margin-left": 8,
+  "margin-right": 8,
+  "output": [
+    "HDMI-A-1",
+    "DP-2",
+    "eDP-1"
+  ],
+  "modules-left": [
+    "custom/launcher",
+    "hyprland/workspaces"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "battery",
+    "custom/quick-settings",
+    "tray"
+  ],
+  "custom/launcher": {
+    "format": "",
+    "image-path": "@ICON_PATH@",
+    "icon-size": 26,
+    "tooltip": false,
+    "on-click": "pkill wofi 2>/dev/null || wofi --show drun"
+  },
+  "custom/quick-settings": {
+    "format": "󰒓",
+    "tooltip": true,
+    "tooltip-format": "Alcor Control Center",
+    "on-click": "vibepanel popover toggle quick-settings"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "sort-by-number": true,
+    "all-outputs": false
+  },
+  "clock": {
+    "format": "  {:%d.%m.%Y  |  %H:%M}",
+    "tooltip": true,
+    "on-click": "vibepanel popover toggle clock"
+  },
+  "cpu": {
+    "format": "  {usage}%",
+    "tooltip": true
+  },
+  "memory": {
+    "format": "  {percentage}%",
+    "tooltip": true
+  },
+  "network": {
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰈀",
+    "format-linked": "󰈀",
+    "format-disconnected": "󰤭",
+    "format-disabled": "󰤮",
+    "format-icons": {
+      "wifi": [
+        "󰤯",
+        "󰤟",
+        "󰤢",
+        "󰤥",
+        "󰤨"
+      ],
+      "ethernet": "󰈀",
+      "disconnected": "󰤭",
+      "disabled": "󰤮"
+    },
+    "tooltip": true,
+    "tooltip-format-wifi": "{essid}\nSinyal: {signalStrength}%\nIP: {ipaddr}",
+    "tooltip-format-ethernet": "Ethernet: {ifname}\nIP: {ipaddr}",
+    "tooltip-format-disconnected": "Bağlantı yok",
+    "on-click": "nm-connection-editor"
+  },
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "󰝟  Sessiz",
+    "format-icons": {
+      "headphone": "",
+      "hands-free": "󰋎",
+      "headset": "󰋎",
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+    "scroll-step": 1,
+    "tooltip": true
+  },
+  "battery": {
+    "format": "{icon}  {capacity}%",
+    "format-charging": "  {capacity}%",
+    "format-full": "  {capacity}%",
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "tooltip": true
+  },
+  "tray": {
+    "spacing": 8,
+    "icon-size": 16
+  }
+}

@@ -1,0 +1,126 @@
+/* ALCOR PENTEST — translucent burgundy bar and black glass modules */
+* {
+    font-family: "Noto Sans", "Symbols Nerd Font", sans-serif;
+    font-size: 12px;
+    border: none;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(@ACCENT_DARK_RGB@, 0.25);
+    color: #eeeeee;
+    border-bottom: 1px solid rgba(@ACCENT_RGB@, 0.45);
+}
+
+#custom-launcher,
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#battery,
+#tray {
+    background: rgba(0, 0, 0, 0.35);
+    color: #eeeeee;
+    border: 1px solid rgba(@ACCENT_RGB@, 0.68);
+    border-radius: 7px;
+}
+
+#custom-launcher {
+    padding: 0 12px;
+    margin: 5px 6px;
+}
+
+#custom-launcher:hover,
+#network:hover,
+#pulseaudio:hover,
+#tray:hover {
+    background: rgba(@ACCENT_DARK_RGB@, 0.72);
+}
+
+#workspaces {
+    margin: 5px 3px;
+    padding: 0 3px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: #cccccc;
+    padding: 0 11px;
+    margin: 3px 2px;
+    border-radius: 5px;
+}
+
+#workspaces button.active {
+    background: rgba(@ACCENT_DARK_RGB@, 0.35);
+    color: #ffffff;
+    border: 1px solid rgba(@ACCENT_RGB@, 0.75);
+}
+
+#workspaces button:hover {
+    background: rgba(@ACCENT_RGB@, 0.30);
+    color: #ffffff;
+}
+
+#clock {
+    color: @ACCENT_SOFT@;
+    font-weight: bold;
+    padding: 0 14px;
+    margin: 5px 4px;
+}
+
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#battery,
+#tray {
+    padding: 0 12px;
+    margin: 5px 3px;
+}
+
+/* CPU, RAM and battery are deliberately display-only. */
+#cpu,
+#memory,
+#battery {
+    color: #eeeeee;
+}
+
+#network,
+#pulseaudio {
+    color: #f0c0c5;
+}
+
+#battery.warning {
+    color: @ACCENT_SOFT@;
+}
+
+#battery.critical {
+    color: @ACCENT_BRIGHT@;
+}
+/* ALCOR CONTROL CENTER BUTTON */
+
+#custom-quick-settings {
+    background: rgba(0, 0, 0, 0.35);
+    color: @ACCENT_SOFT@;
+    border: 1px solid rgba(@ACCENT_RGB@, 0.65);
+    border-radius: 7px;
+    padding: 0 13px;
+    margin: 5px 3px;
+    font-size: 16px;
+}
+
+#custom-quick-settings:hover {
+    background: rgba(@ACCENT_RGB@, 0.35);
+    color: #ffffff;
+}
+
+
+
+/* AlcorLand calendar trigger — subtle hover feedback */
+#clock:hover {
+    background: rgba(@ACCENT_DARK_RGB@, 0.55);
+    color: #ffffff;
+    border-color: rgba(@ACCENT_BRIGHT_RGB@, 0.85);
+}

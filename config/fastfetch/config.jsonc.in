@@ -1,0 +1,90 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "logo": {
+        "source": "@ICON_PATH@",
+        "type": "kitty",
+        "color": {
+            "1": "@ACCENT@",
+            "2": "@FOREGROUND@",
+            "3": "@MUTED@"
+        },
+        "width": 33
+    },
+
+    "display": {
+        "color": "",
+        "bar": {
+            "char": {
+                "total": "─"
+            },
+            "width": 10
+        },
+        "key": {
+            "width": 16
+        },
+        "separator": " "
+    },
+
+    "modules": [
+        {
+            "type": "title",
+            "key": "{#38;2;255;237;207}  ",
+            "keyWidth": 4,
+            "format": "{#38;2;255;237;207}{1}@{2}"
+        },
+        {
+            "type": "custom",
+            "key": "╭────────────╮",
+            "keyColor": "@ACCENT@"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ Kernel {#keys}  {#white}│",
+            "type": "kernel"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@{icon} Distro {#keys}  {#white}│",
+            "type": "os"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ WM {#keys}      {#white}│",
+            "type": "wm",
+            "format": "AlcorLand 1.0"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@󰏖 Packages {#keys}{#white}│",
+            "type": "packages"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ Terminal {#keys}{#white}│",
+            "type": "terminal"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ CPU      {#keys}{#white}│",
+            "type": "cpu",
+            "format": "{1} [{3} cores]"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@󰢮 GPU      {#keys}{#white}│",
+            "type": "gpu"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ RAM      {#keys}{#white}│",
+            "type": "memory"
+        },
+        {
+            "type": "custom",
+            "key": "├────────────┤",
+            "keyColor": "white"
+        },
+        {
+            "key": "{#white}│ @FASTFETCH_ACCENT@ colors   {#keys}{#white}│",
+            "type": "colors",
+            "symbol": "circle"
+        },
+        {
+            "type": "custom",
+            "key": "╰────────────╯",
+            "keyColor": "@ACCENT@"
+        }
+    ]
+}

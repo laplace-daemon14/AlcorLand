@@ -1,0 +1,86 @@
+# =========================================
+# ALCORLAND - KITTY TERMINAL
+# =========================================
+
+# Typography
+font_family monospace
+font_size 11.5
+bold_font auto
+italic_font auto
+
+# Background
+background @KITTY_BACKGROUND@
+foreground @KITTY_FOREGROUND@
+background_opacity 0.40
+dynamic_background_opacity yes
+
+# Cursor
+cursor @ACCENT_BRIGHT@
+cursor_text_color #ffffff
+cursor_shape beam
+cursor_blink_interval 0
+
+# Selection
+selection_foreground #ffffff
+selection_background @ACCENT_DARK@
+
+# URLs
+url_color @ACCENT_SOFT@
+url_style straight
+
+# Window spacing
+window_padding_width 10
+confirm_os_window_close 0
+
+# Window borders
+active_border_color @ACCENT_BRIGHT@
+inactive_border_color @ACCENT_DARK@
+bell_border_color @ACCENT_BRIGHT@
+
+# Tabs
+tab_bar_style powerline
+active_tab_foreground #ffffff
+active_tab_background @ACCENT_DARK@
+inactive_tab_foreground @KITTY_MUTED@
+inactive_tab_background @KITTY_BACKGROUND@
+tab_bar_background @KITTY_BACKGROUND@
+
+# Terminal behavior
+scrollback_lines 10000
+enable_audio_bell no
+
+# =========================================
+# ALCORLAND COLOR PALETTE
+# =========================================
+
+# Black
+color0 @KITTY_COLOR0@
+color8 @KITTY_COLOR8@
+
+# Theme accent
+color1 @KITTY_COLOR1@
+color9 @KITTY_COLOR9@
+
+# Green
+color2 @KITTY_COLOR2@
+color10 @KITTY_COLOR10@
+
+# Yellow
+color3 @KITTY_COLOR3@
+color11 @KITTY_COLOR11@
+
+# Blue (semantic ANSI colors remain stable)
+color4 @KITTY_COLOR4@
+color12 @KITTY_COLOR12@
+
+# Theme accent / magenta slot follows selected Alcor identity
+color5 @KITTY_COLOR5@
+color13 @KITTY_COLOR13@
+
+# Cyan
+color6 @KITTY_COLOR6@
+color14 @KITTY_COLOR14@
+
+# White
+color7 @KITTY_COLOR7@
+color15 @KITTY_COLOR15@

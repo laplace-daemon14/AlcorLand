@@ -1,0 +1,31 @@
+# AlcorLand VibePanel configuration
+[bar]
+position = "top"
+size = 36
+spacing = 8
+screen_margin = 6
+inset = 8
+padding = 4
+border_radius = 30
+popover_offset = 8
+outputs = ["DP-2"]
+background_color = "#080808"
+background_opacity = 0.0
+
+[widgets]
+left = []
+center = ["clock"]
+right = ["quick_settings"]
+border_radius = 38
+background_color = "#080808"
+background_opacity = 0.85
+popover_background_opacity = 0.94
+
+[theme]
+mode = "dark"
+accent = "@ACCENT@"
+blur = true
+outline = true
+outline_width = 1
+outline_color = "@ACCENT@"
+outline_opacity = 0.75

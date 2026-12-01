@@ -1,0 +1,3 @@
+-- AlcorLand user-owned monitor configuration.
+-- Add your own hl.monitor({...}) rules here.
+-- Theme changes intentionally never overwrite this file.

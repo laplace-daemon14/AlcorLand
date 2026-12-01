@@ -1,0 +1,6 @@
+# AlcorLand wallpaper profile. Empty monitor is the fallback for all displays.
+wallpaper {
+    monitor =
+    path = @WALLPAPER_PATH@
+    fit_mode = cover
+}
